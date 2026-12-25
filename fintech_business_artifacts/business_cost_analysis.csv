@@ -1,0 +1,11 @@
+Metric,Value
+Total Customers,20000
+Actual Churners,1000
+Customers Targeted,2095
+Churners Identified,357
+Churners Missed,643
+Baseline Cost,1000000
+Contact Cost,209500
+Missed Churn Cost,643000
+Total Optimized Cost,852500
+Estimated Savings,147500

@@ -1,0 +1,4 @@
+predicted_risk_category,retention_campaign,retention_priority,Total_Customers,Average_Churn_Score,Action_Within_Days,Cost_Per_Customer,Estimated_Campaign_Cost
+High,Immediate Retention Campaign,Priority 1,10297,8.058336408662717,1,100,1029700
+Low,Regular Loyalty Campaign,Priority 3,58406,4.127151491285142,30,5,292030
+Medium,Preventive Engagement Campaign,Priority 2,31297,5.615653896539604,7,30,938910
