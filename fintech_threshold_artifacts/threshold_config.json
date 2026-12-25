@@ -1,0 +1,28 @@
+{
+    "model_name": "Extra Trees Classifier",
+    "default_threshold": 0.5,
+    "optimal_threshold": 0.06499999999999995,
+    "best_f1_threshold": 0.06699999999999995,
+    "recall_based_threshold": 0.04999999999999997,
+    "business_cost_threshold": 0.06499999999999995,
+    "selection_strategy": "Minimum Business Cost",
+    "contact_cost_inr": 100,
+    "false_negative_cost_inr": 1000,
+    "threshold_optimized": true,
+    "input_features": [
+        "age",
+        "region",
+        "employment_type",
+        "annual_income_inr",
+        "account_tenure_months",
+        "app_plan",
+        "monthly_transactions",
+        "monthly_spend_inr",
+        "average_balance_inr",
+        "failed_payments_6m",
+        "support_tickets_6m",
+        "days_since_last_login",
+        "has_savings_goal",
+        "auto_save_enabled"
+    ]
+}
